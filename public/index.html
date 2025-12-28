@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Manajemen Resep Makanan</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="app">
+        <div class="sidebar">
+            <h2>MyRecipeBook</h2>
+            <div class="menu active" onclick="load()">Daftar Resep</div>
+        </div>
+
+        <div class="main">
+            <div class="topbar">
+                <input type="text" id="search" placeholder="Cari resep atau bahan...">
+                <button class="btn-add" onclick="openModal()">+ Tambah Resep</button>
+            </div>
+
+            <div class="stats">
+                <div class="stat-card">
+                    <h3>Data Resep</h3>
+                    <h1 id="total">0</h1>
+                </div>
+            </div>
+
+            <div class="grid" id="container"></div>
+        </div>
+    </div>
+
+    <div class="modal" id="modal">
+        <div class="modal-box">
+            <h3 id="modalTitle">Tambah Resep Baru</h3>
+            <input type="text" id="judul" placeholder="Judul Masakan (Contoh: Ayam Bakar)">
+            <input type="text" id="kategori" placeholder="Kategori (Contoh: Lauk Pauk)">
+            <textarea id="bahan" placeholder="Daftar Bahan-bahan..." rows="4"></textarea>
+            <textarea id="deskripsi" placeholder="Cara Pembuatan / Deskripsi..." rows="4"></textarea>
+            
+            <div class="actions">
+                <button class="btn-cancel" onclick="closeModal()">Batal</button>
+                <button class="btn-save" onclick="simpan()">Simpan Resep</button>
+            </div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>

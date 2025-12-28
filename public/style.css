@@ -1,0 +1,125 @@
+* {
+    font-family: 'Segoe UI', sans-serif;
+    box-sizing: border-box;
+}
+body {
+    margin: 0;
+    background: #f1f5f9;
+}
+.app {
+    display: flex;
+    height: 100vh;
+}
+/* SIDEBAR */
+.sidebar {
+    width: 220px;
+    background: #0f172a;
+    color: white;
+    padding: 20px;
+}
+.sidebar h2 { margin-bottom: 30px; }
+.menu {
+    padding: 10px;
+    border-radius: 8px;
+    cursor: pointer;
+    margin-bottom: 5px;
+}
+.menu.active, .menu:hover { background: #1e293b; }
+/* MAIN */
+.main {
+    flex: 1;
+    padding: 20px;
+    overflow-y: auto;
+}
+/* TOPBAR */
+.topbar {
+    display: flex;
+    justify-content: space-between;
+    gap: 10px;
+}
+.topbar input {
+    flex: 1;
+    padding: 10px;
+    border-radius: 8px;
+    border: 1px solid #ccc;
+}
+.topbar button {
+    background: #22c55e;
+    border: none;
+    padding: 10px 16px;
+    border-radius: 8px;
+    color: white;
+    cursor: pointer;
+}
+/* STATS */
+.stats { margin: 20px 0; }
+.stat-card {
+    background: white;
+    padding: 15px;
+    width: 180px;
+    border-radius: 12px;
+    box-shadow: 0 2px 4px rgba(0,0,0,0.05);
+}
+/* GRID */
+.grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(260px, 1fr));
+    gap: 15px;
+}
+/* CARD */
+.card {
+    background: white;
+    padding: 15px;
+    border-radius: 14px;
+    box-shadow: 0 2px 5px rgba(0,0,0,0.05);
+}
+.badge {
+    display: inline-block;
+    background: #e0f2fe;
+    color: #0369a1;
+    padding: 4px 8px;
+    border-radius: 6px;
+    font-size: 12px;
+    margin-bottom: 8px;
+}
+.card h4 { margin: 5px 0; }
+.card p { font-size: 14px; color: #64748b; }
+.card .actions {
+    display: flex;
+    gap: 8px;
+    margin-top: 15px;
+}
+.card button {
+    flex: 1;
+    border: none;
+    padding: 8px;
+    border-radius: 8px;
+    cursor: pointer;
+    font-weight: 500;
+}
+.edit { background: #facc15; }
+.delete { background: #ef4444; color: white; }
+/* MODAL */
+.modal {
+    position: fixed;
+    inset: 0;
+    background: rgba(0,0,0,0.4);
+    display: none;
+    align-items: center;
+    justify-content: center;
+    z-index: 1000;
+}
+.modal-box {
+    background: white;
+    width: 360px;
+    padding: 20px;
+    border-radius: 14px;
+}
+.modal-box input, .modal-box textarea {
+    width: 100%;
+    padding: 10px;
+    margin: 8px 0;
+    border: 1px solid #ddd;
+    border-radius: 6px;
+}
+.actions { display: flex; gap: 10px; }
